@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-06T02:55:35.185983",
+  "content": {
+    "type": "fact",
+    "text": "Python uses indentation to define code blocks, making it unique among major programming languages.",
+    "category": "Programming Languages"
+  }
+}
