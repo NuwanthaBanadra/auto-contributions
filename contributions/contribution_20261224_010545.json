@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-24T01:05:45.998945",
+  "content": {
+    "type": "fact",
+    "text": "The first version of Git was created by Linus Torvalds in just 10 days.",
+    "category": "Tools"
+  }
+}
